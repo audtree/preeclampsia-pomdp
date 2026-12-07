@@ -1,5 +1,7 @@
 # CS238 final project on preeclampsia
 
+### Abstract
 Preeclampsia is a serious blood pressure condition that develops during pregnancy. Early detection and managemement of risk can prevent adverse and sometimes fatal maternal and fetal outcomes. Doctors ascertain preeclampsia diagnoses through sequential diagnostic tests, which can be aptly modeled as a Partially Observable Markov Decision Process (POMDP) due to tests' varying accuracy, cost, and outcome depending on each patients' true underlying preeclampsia status. While literature on machine learning models for single-timepoint prediction of preeclampsia risk exists, application of reinforcement learning (RL) methods are sparse. In this work, we develop a POMDP model that allows for identification of a dynamic preeclampsia diagnostic testing strategy and use a diagnostic test that has shown promise in single-timestep, static prediction, uterine artery Doppler ultrasound data. We run four planning algorithms, comparing QMDP and PBVI algorithms to clinical and random baselines. PBVI outperforms QMDP and both baselines, showcasing the value of partial observability in a preeclampsia diagnosis planning algorithm and the potential for RL algorithms to be useful for informing preeclampsia diagnosis strategies. 
 
-See python notebook `main.ipynb` for implementation. Our can be accessed freely online and processed with the provided code. 
+### Code
+See python notebook `main.ipynb` for implementation. Our can be accessed freely online at [Mendeley](https://data.mendeley.com/datasets/zsjhvy9ytx/1) and processed with the provided code. 
